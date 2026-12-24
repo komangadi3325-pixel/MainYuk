@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MainYuk! — Mini Game Anak PAUD</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app">
+
+  <!-- NAVBAR  -->
+  <header class="navbar">
+    <div class="logo" onclick="goTo('home')">
+      <span class="star">★</span> MainYuk!
+    </div>
+    <nav class="nav-links">
+      <a onclick="goTo('home')">Permainan</a>
+      <a onclick="scrollToSection('caraMain')">Cara Main</a>
+      <a onclick="scrollToSection('faq')">FAQ</a>
+      <a onclick="startGame('hewan')">Belajar</a>
+    </nav>
+    <div class="nav-right">
+      <button class="pill-btn pink" onclick="startGame('hewan')">Mulai Main</button>
+    </div>
+  </header>
+
+  <!-- SCREEN: HOME  -->
+  <section class="screen active" id="screen-home">
+
+    <!-- HERO -->
+    <div class="hero">
+      <div>
+        <h1>Hewan &amp; Warna<br><span>Jadi Seru</span> Setiap Hari</h1>
+        <p>Main Yuk! adalah mini game untuk anak PAUD dan pra-TK. Si kecil mengenal nama hewan dan warna lewat gambar besar, tombol yang mudah disentuh, dan perayaan kecil di setiap jawaban benar.</p>
+        <div class="hero-actions">
+          <button class="btn-big" onclick="startGame('hewan')">Mulai Main →</button>
+          <button class="btn-ghost" onclick="scrollToSection('caraMain')">Cara Main</button>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="art-card">
+          <span class="badge-gratis">Gratis</span>
+          <span class="sparkle s1">✨</span>
+          <span class="sparkle s2">⭐</span>
+          <div class="emoji-stack">
+            🧒
+            <small>🐱🐥</small>
+          </div>
+        </div>
+        <div class="squiggle">〰️</div>
+      </div>
+    </div>
+
+    <!-- MARQUEE -->
+    <div class="marquee">
+      <div class="marquee-track">
+        <span><i class="dot" style="background:#f05252"></i>Merah</span>
+        <span><i class="dot" style="background:#f59e0b"></i>Kuning</span>
+        <span><i class="dot" style="background:#3b82f6"></i>Biru</span>
+        <span><i class="dot" style="background:#22c55e"></i>Hijau</span>
+        <span><i class="dot" style="background:#a855f7"></i>Ungu</span>
+        <span><i class="dot" style="background:#ff9f43"></i>Oranye</span>
+        <span><i class="dot" style="background:#f472b6"></i>Pink</span>
+        <span>🐱 Kucing</span>
+        <span>🐶 Anjing</span>
+        <span>🐮 Sapi</span>
+        <span>🐔 Ayam</span>
+        <span>🦆 Bebek</span>
+        <span>🦁 Singa</span>
+        <span><i class="dot" style="background:#f05252"></i>Merah</span>
+        <span><i class="dot" style="background:#f59e0b"></i>Kuning</span>
+        <span><i class="dot" style="background:#3b82f6"></i>Biru</span>
+        <span><i class="dot" style="background:#22c55e"></i>Hijau</span>
+        <span><i class="dot" style="background:#a855f7"></i>Ungu</span>
+        <span><i class="dot" style="background:#ff9f43"></i>Oranye</span>
+        <span><i class="dot" style="background:#f472b6"></i>Pink</span>
+        <span>🐱 Kucing</span>
+        <span>🐶 Anjing</span>
+        <span>🐮 Sapi</span>
+        <span>🐔 Ayam</span>
+        <span>🦆 Bebek</span>
+        <span>🦁 Singa</span>
+      </div>
+    </div>
+
+    <!-- PILIH PERMAINAN -->
+    <div class="section" id="permainan">
+      <div class="section-head">
+        <h2>Pilih Permainan</h2>
+        <p>Mulai dari yang paling disukai si kecil. Permainan lain sedang kami siapkan.</p>
+      </div>
+      <div class="game-grid">
+        <div class="game-card" onclick="startGame('hewan')">
+          <div class="thumb animals">🐶</div>
+          <h3>Tebak Hewan</h3>
+          <p>Kenali kucing, anjing, sapi, ayam, bebek, dan singa lewat gambar lucu.</p>
+          <span class="go">Mainkan →</span>
+        </div>
+        <div class="game-card" onclick="startGame('warna')">
+          <div class="thumb colors">🎨</div>
+          <h3>Tebak Warna</h3>
+          <p>Belajar tujuh warna dasar dengan gumpalan cat yang bergoyang.</p>
+          <span class="go">Mainkan →</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARA MAIN -->
+    <div class="section" id="caraMain">
+      <div class="section-head">
+        <h2>Cara Main</h2>
+        <p>Cukup tiga langkah. Dampingi si kecil agar belajarnya makin hangat.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <div class="ico">🎮</div>
+          <h4>Pilih permainan</h4>
+          <p>Pilih Hewan atau Warna sesuai minat si kecil hari ini.</p>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <div class="ico">🔊</div>
+          <h4>Bacakan pertanyaannya</h4>
+          <p>Bacakan pertanyaan di layar, misalnya "Mana kucing?", dengan suara yang ceria.</p>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <div class="ico">👆</div>
+          <h4>Sentuh jawabannya</h4>
+          <p>Si kecil menyentuh gambar yang benar dan merayakannya dengan konfeti.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <div class="section" id="faq">
+      <div class="section-head">
+        <h2>Pertanyaan Orang Tua</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Untuk usia berapa permainan ini? <span class="chev">▾</span>
+          </button>
+          <div class="faq-a">Main Yuk! dirancang untuk anak usia 2 sampai 6 tahun, baik di rumah maupun di kelas PAUD dan TK.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Apakah permainan ini gratis? <span class="chev">▾</span>
+          </button>
+          <div class="faq-a">Ya, semua permainan di Main Yuk! bisa dimainkan gratis tanpa biaya tersembunyi.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">
+            Apakah perlu koneksi internet? <span class="chev">▾</span>
+          </button>
+          <div class="faq-a">Tidak. Setelah halaman terbuka, permainan bisa dimainkan tanpa koneksi internet.</div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- SCREEN: QUIZ  -->
+  <section class="screen" id="screen-quiz">
+    <div class="quiz-wrap">
+      <div class="quiz-top">
+        <button class="back-btn" onclick="goTo('home')">← Beranda</button>
+        <div class="quiz-title" id="quizTitle">Kuis Hewan</div>
+      </div>
+
+      <div class="quiz-bar">
+        <div class="tab-switch">
+          <button id="tabHewan" onclick="startGame('hewan')">Hewan</button>
+          <button id="tabWarna" onclick="startGame('warna')">Warna</button>
+        </div>
+        <div class="progress-dots" id="progressDots"></div>
+        <button class="mute-btn" id="muteBtn" onclick="toggleMute()" title="Suara narator">🔊</button>
+      </div>
+      <hr class="quiz-divider" />
+
+      <div class="question-area">
+        <div class="soal-label" id="soalLabel">SOAL 1 DARI 5</div>
+        <h2 class="question">
+          <span id="qPrefix">Mana</span>
+          <span class="q-highlight" id="qHighlight">anjing</span>
+          <span>?</span>
+          <button class="speaker-btn" onclick="speakCurrentQuestion()" title="Bacakan pertanyaan">🔊</button>
+        </h2>
+        <p class="hint">Sentuh gambar untuk mendengar suaranya</p>
+      </div>
+
+      <div class="options" id="options"></div>
+
+      <div class="confirm-row">
+        <button class="confirm-btn" id="confirmBtn" onclick="confirmAnswer()">✓ Konfirmasi Jawaban</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREEN: RESULT  -->
+  <section class="screen" id="screen-result">
+    <div class="result-wrap">
+      <div class="stars-row">
+        <span class="star-big">⭐</span>
+        <span class="star-big center">⭐</span>
+        <span class="star-big">⭐</span>
+      </div>
+      <h2>Kamu Hebat!</h2>
+      <p id="resultText">Kamu menjawab 5 dari 5 soal langsung benar dan dapat 3 bintang.</p>
+      <div class="result-actions">
+        <button class="btn-big" onclick="startGame(state.mode)">Main Lagi →</button>
+        <button class="btn-ghost" onclick="goTo('home')">Ganti Permainan</button>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="audio.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
